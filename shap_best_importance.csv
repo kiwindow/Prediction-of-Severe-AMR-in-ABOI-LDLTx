@@ -1,0 +1,44 @@
+,mean_abs_SHAP
+AtoO,0.07977
+Anti-A antibody,0.03272
+Blood loss,0.01719
+LD_Primary biliary cholangitis,0.01682
+IgG2 MFI ratio,0.01365
+CDC pre-transplant B cell Cold,0.01177
+Age Recipient,0.01145
+Age Donor,0.00826
+Total IgG MFI ratio,0.00804
+MTG IgG antibody titer,0.00697
+Total C1q MFI ratio,0.00628
+BtoA,0.00614
+AtoB,0.00538
+Cr,0.00519
+IgG3 MFI ratio,0.00495
+IgG1 MFI ratio,0.00491
+IgG4 MFI ratio,0.00445
+Rel_Younger brother,0.00432
+Tbil,0.00424
+LD_Alcoholic cirrhosis,0.00424
+PTINR,0.00402
+LD_Metabolic dysfunction-associated steatohepatitis,0.00364
+MELD,0.00347
+Rel_Husband,0.00347
+BtoO,0.00299
+Male Recipient,0.00279
+ABtoA,0.00243
+Na,0.00181
+FCXM pre-transplant B cell MFI,0.00176
+CDC pre-transplant T cell Warm,0.00165
+Male Donor,0.00149
+LeftLobe,0.00141
+Pre-transplant Luminex Class I DSA,0.00128
+Rel_Wife,0.00123
+LD_Hepatocellular carcinoma,0.00122
+Pre-transplant Luminex Class II DSA,0.00121
+FCXM pre-transplant T cell MFI,0.00117
+LD_Other,0.00116
+CDC pre-transplant B cell Warm,0.0007
+Rel_Eldest daughter,0.00013
+Rel_Child,0.00011
+Rel_Cousin,0.0001
+Rel_Son,9e-05

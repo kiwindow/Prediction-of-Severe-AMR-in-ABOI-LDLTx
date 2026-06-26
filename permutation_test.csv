@@ -1,0 +1,2 @@
+model,observed_AUC,perm_mean,n_perm,p_value
+Extra Trees,0.9365,0.3982,1000,0.018

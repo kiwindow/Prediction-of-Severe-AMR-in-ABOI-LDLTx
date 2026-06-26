@@ -1,0 +1,44 @@
+,L1_logit_coef,LDA_coef,ExtraTrees_imp,abs_LDA
+AtoO,2.118,6.3071,0.2472,6.3071
+Anti-A antibody,0.0,1.3691,0.1222,1.3691
+Blood loss,-0.0551,-2.146,0.0594,2.146
+IgG2 MFI ratio,-0.8341,1.4581,0.056,1.4581
+LD_Primary biliary cholangitis,0.0342,2.3831,0.0486,2.3831
+Age Recipient,0.0,-0.2947,0.0386,0.2947
+Age Donor,0.0,0.4338,0.0299,0.4338
+Total IgG MFI ratio,0.0,-1.3069,0.0295,1.3069
+CDC pre-transplant B cell Cold,0.0,-3.0479,0.0294,3.0479
+Total C1q MFI ratio,0.0,-2.7273,0.028,2.7273
+MTG IgG antibody titer,-0.1138,-1.3359,0.0249,1.3359
+BtoA,0.0,-4.4189,0.0243,4.4189
+IgG1 MFI ratio,0.0,1.735,0.0208,1.735
+IgG4 MFI ratio,0.0,-1.9274,0.019,1.9274
+Cr,0.0,-7.2738,0.0176,7.2738
+PTINR,0.0,-2.6254,0.0167,2.6254
+IgG3 MFI ratio,0.0,-5.7144,0.0158,5.7144
+AtoB,0.0,1.8472,0.0154,1.8472
+Tbil,0.0,-0.8196,0.0143,0.8196
+LD_Metabolic dysfunction-associated steatohepatitis,0.0,-0.8373,0.0132,0.8373
+LD_Alcoholic cirrhosis,0.0,3.2305,0.0118,3.2305
+Na,0.0,0.2854,0.0115,0.2854
+MELD,-0.0376,6.8882,0.0111,6.8882
+Rel_Husband,0.0,1.1536,0.0106,1.1536
+BtoO,0.0,4.6676,0.0101,4.6676
+Rel_Younger brother,0.0,-2.8217,0.0095,2.8217
+ABtoA,0.0,-1.1255,0.0084,1.1255
+Male Donor,0.0,-1.2765,0.0068,1.2765
+Male Recipient,0.0,1.6429,0.0064,1.6429
+LeftLobe,0.0,9.6342,0.0062,9.6342
+Rel_Wife,0.0,1.6869,0.0056,1.6869
+LD_Other,0.0,-3.4089,0.0054,3.4089
+FCXM pre-transplant B cell MFI,0.0,-0.3137,0.0044,0.3137
+Pre-transplant Luminex Class I DSA,0.0,-0.3137,0.0044,0.3137
+CDC pre-transplant T cell Warm,0.0,0.7691,0.0042,0.7691
+LD_Hepatocellular carcinoma,0.0,-0.2667,0.004,0.2667
+FCXM pre-transplant T cell MFI,0.0,-0.3137,0.0035,0.3137
+Pre-transplant Luminex Class II DSA,0.0,0.7691,0.0031,0.7691
+CDC pre-transplant B cell Warm,0.0,0.7691,0.0021,0.7691
+Rel_Child,0.0,4.596,0.0004,4.596
+Rel_Son,0.0,-6.0888,0.0,6.0888
+Rel_Eldest daughter,0.0,-0.7406,0.0,0.7406
+Rel_Cousin,0.0,-1.2984,0.0,1.2984
