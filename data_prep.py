@@ -1,6 +1,6 @@
 """Shared data loading / preprocessing for the Severe Rejection classifier.
 
-Same modeling method as 10_分類問題_old, adapted for liverdata8.1.xlsx:
+Same modeling method as 10_分類問題_old, adapted for liverdata8.2.xlsx:
   - target = "Severe Rejection" (last column)
   - the two text columns are encoded:
       * "Relationship to recipient": full one-hot (all categories)
@@ -10,7 +10,7 @@ Same modeling method as 10_分類問題_old, adapted for liverdata8.1.xlsx:
 """
 import pandas as pd
 
-DATA = "liverdata8.1.xlsx"
+DATA = "liverdata8.2.xlsx"
 TARGET = "Severe Rejection"
 MIN_LD = 3  # Liver Disease categories with fewer rows are merged into "Other"
 

@@ -14,7 +14,7 @@ test, and SHAP analysis.
 
 ## Data
 
-`liverdata8.1.xlsx` — one sheet, 24 ABO-I LDLT recipients × 34 columns. Fully de-identified
+`liverdata8.2.xlsx` — one sheet, 24 ABO-I LDLT recipients × 34 columns. Fully de-identified
 (no names, dates, or medical-record numbers). The target is the last column, `Severe Rejection`
 (1 = severe AMR, 0 = no severe rejection).
 
@@ -29,7 +29,7 @@ Key columns:
 | `LeftLobe` | graft type (1 = left lobe) |
 | `Na`, `Cr`, `Tbil`, `PTINR`, `MELD` | pre-transplant labs / MELD score |
 | `CDC … `, `FCXM … `, `Pre-transplant Luminex Class I/II DSA` | crossmatch / DSA results |
-| `Anti-A antibody`, `MTG IgG antibody titer` | anti-A/B antibody status and titer |
+| `Anti-A antibody`, `MTS IgG antibody titer` | anti-A/B antibody status and titer |
 | `Total IgG / IgG1–IgG4 / Total C1q MFI ratio` | flow-cytometry anti-A/B antibody indices (positive > 2.0) |
 | `Blood loss` | intraoperative blood loss (mL) |
 | `Severe Rejection` | **target** (1 = severe AMR) |
