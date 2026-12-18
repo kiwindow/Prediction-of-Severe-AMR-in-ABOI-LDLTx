@@ -2,7 +2,7 @@
 
 
 Code and de-identified data for the exploratory machine-learning classification of
-**severe antibody-mediated rejection (AMR)** after **ABO-incompatible living donor liver
+**moderate-to-severe antibody-mediated rejection (AMR)** after **ABO-incompatible living donor liver
 transplantation (ABO-I LDLT)**, reported in the accompanying manuscript (journal *Antibodies*).
 
 The study's central finding is that severe AMR occurred only when a recipient combined a
