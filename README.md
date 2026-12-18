@@ -1,4 +1,5 @@
-# Prediction of Severe AMR in ABO-Incompatible Living Donor Liver Transplantation
+# Pre-transplant C1q-Binding Anti-A/B Antibody and Intraoper-ative Blood Loss Are Associated with Moderate-to-Severe An-tibody-Mediated Rejection in ABO-Incompatible Living Donor Liver Transplantation: A Case Series of Three Patients<img width="442" height="147" alt="image" src="https://github.com/user-attachments/assets/1faa4aac-ce0d-4b19-960a-ef3e4da57d0c" />
+
 
 Code and de-identified data for the exploratory machine-learning classification of
 **severe antibody-mediated rejection (AMR)** after **ABO-incompatible living donor liver
